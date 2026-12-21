@@ -3,125 +3,318 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Publications — Hafeez Ullah</title>
-  <meta name="description" content="Publications by Hafeez Ullah — Balochi NLP, low-resource languages, and multilingual LLM evaluation.">
+  <title>Publications &amp; Research Pipeline — Hafeez Ullah</title>
+  <meta name="description" content="Publications, completed manuscripts, and thesis research pipeline by Hafeez Ullah — Balochi NLP, Perso-Arabic script LMs, and multilingual evaluation.">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+  <script src="assets/js/main.js"></script>
 </head>
 <body>
 
 <nav>
   <div class="nav-inner">
-    <a class="nav-brand" href="index.html">Hafeez Ullah</a>
-    <ul class="nav-links">
-      <li><a href="index.html">About</a></li>
-      <li><a href="publications.html" class="active">Publications</a></li>
-      <li><a href="teaching.html">Teaching</a></li>
-      <li><a href="team.html">Team</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="cv.html">CV</a></li>
-    </ul>
+    <div class="nav-brand-wrap">
+      <a class="nav-brand" href="index.html">Hafeez Ullah</a>
+      <span class="nav-tag">AIDIRL · Univ. of Gwadar</span>
+    </div>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="index.html">About</a></li>
+        <li><a href="publications.html" class="active">Publications</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="cv.html">CV</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode"></button>
+    </div>
   </div>
 </nav>
 
 <main class="container">
-  <h2 style="margin-top:2rem;">Publications</h2>
-  <p>Publications in reverse chronological order. My work centers on NLP for the Balochi language and multilingual evaluation of large language models.</p>
+  <div class="page-hero">
+    <h1>Publications &amp; Research Pipeline</h1>
+    <p>Peer-reviewed publications, completed manuscripts ready for submission, doctoral/master's theses, and active research papers built on my PhD datasets and low-resource Perso-Arabic NLP infrastructure.</p>
+  </div>
 
-  <div class="pub">
-    <div class="pub-year">2026</div>
-    <div class="pub-body">
-      <div class="pub-title">Global PIQA: Evaluating Physical Commonsense Reasoning Across 100+ Languages and Cultures <span class="badge">Submitted to NeurIPS</span></div>
-      <div class="pub-authors">Tyler A. Chang, et al. — including <strong>Hafeez Ullah</strong> (co-author, Balochi language)</div>
-      <div class="pub-venue">arXiv preprint arXiv:2510.24081</div>
-      <div class="pub-summary">
-        A massive participatory commonsense-reasoning benchmark built by 350+ researchers from 65+ countries,
-        covering 141 language varieties across five continents, 19 language families, and 24 writing systems.
-        I verified translations and integrated culturally specific elements for the Balochi language, helping
-        assess cross-lingual performance gaps — up to 68% accuracy difference between languages — in
-        state-of-the-art LLMs.
-      </div>
-      <div class="pub-links">
-        <a href="https://arxiv.org/abs/2510.24081" target="_blank" rel="noopener">arXiv</a>
-        <a href="https://arxiv.org/pdf/2510.24081" target="_blank" rel="noopener">PDF</a>
+  <div class="filter-bar" role="tablist" aria-label="Filter publications">
+    <button class="filter-btn active" type="button" data-pub-filter="all">All (21)</button>
+    <button class="filter-btn" type="button" data-pub-filter="published">Published (1)</button>
+    <button class="filter-btn" type="button" data-pub-filter="manuscript">Completed &amp; Pre-Submission Manuscripts (6)</button>
+    <button class="filter-btn" type="button" data-pub-filter="pipeline">Thesis &amp; Dataset Pipeline (14)</button>
+  </div>
+
+  <div data-pub-group="published">
+    <h2>Peer-Reviewed Publications</h2>
+
+    <div class="pub pub-featured" data-pub-cat="published">
+      <div class="pub-year">2026</div>
+      <div class="pub-body">
+        <div class="pub-title">
+          Global PIQA: Evaluating Physical Commonsense Reasoning Across 100+ Languages and Cultures
+          <span class="badge badge-published">Published · NeurIPS 2026</span>
+        </div>
+        <div class="pub-authors">Tyler A. Chang, Catherine Arnett, et al. — including <strong>Hafeez Ullah</strong> (co-author, Balochi language lead)</div>
+        <div class="pub-venue">Advances in Neural Information Processing Systems (NeurIPS 2026), Evaluations &amp; Datasets Track</div>
+        <div class="pub-summary">
+          A massive participatory commonsense-reasoning benchmark built by 350+ researchers from 65+ countries, covering 141 language varieties across five continents, 19 language families, and 24 writing systems. Verified translations and authored culturally grounded items for Balochi, quantifying cross-lingual accuracy disparities (up to 68%) in state-of-the-art LLMs.
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2510.24081" target="_blank" rel="noopener">arXiv:2510.24081</a>
+          <a href="https://arxiv.org/pdf/2510.24081" target="_blank" rel="noopener">PDF</a>
+          <a href="https://github.com/mrlbenchmarks/global-piqa" target="_blank" rel="noopener">GitHub</a>
+        </div>
       </div>
     </div>
   </div>
 
-  <div class="pub">
-    <div class="pub-year">2026</div>
-    <div class="pub-body">
-      <div class="pub-title">BalToken: Sub-word Tokenization for a Low-Resource Language Balochi <span class="badge">In preparation</span></div>
-      <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
-      <div class="pub-venue">Ready for publication</div>
-      <div class="pub-summary">
-        Proposes a sub-word tokenization scheme tailored to Balochi's morphology and Perso-Arabic script,
-        reducing out-of-vocabulary rates and improving downstream NLP performance compared to standard
-        tokenizers trained on high-resource languages.
+  <div data-pub-group="manuscript">
+    <h2>Completed &amp; Pre-Submission Manuscripts</h2>
+
+    <div class="pub pub-manuscript" data-pub-cat="manuscript">
+      <div class="pub-year">2026</div>
+      <div class="pub-body">
+        <div class="pub-title">
+          Monolingual Pre-training, Multilingual Adaptation, or Related-Language Transfer? Developing Language Models for Unseen Script-Sharing Languages
+          <span class="badge badge-manuscript">Manuscript Ready · TACL</span>
+        </div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong>, et al.</div>
+        <div class="pub-venue">PhD Flagship Encoder &amp; Cross-Lingual Transfer Study</div>
+        <div class="pub-summary">
+          Systematic 18-encoder investigation over a 60.2M-word Balochi corpus comparing scratch BERT pre-training, continual MLM and LoRA adaptation, within-model script/diacritic ablations across 20 tokenizers, zero-shot Urdu vs. Persian UD POS and NER transfer, and 4-way <em>BalochiBitext-1k</em> sentence retrieval. Demonstrates that non-destructive tokenization and shared socio-scriptal conventions make Urdu a measurably stronger transfer source than genealogically closer Persian.
+        </div>
+      </div>
+    </div>
+
+    <div class="pub pub-manuscript" data-pub-cat="manuscript">
+      <div class="pub-year">2026</div>
+      <div class="pub-body">
+        <div class="pub-title">
+          Adapting Gemma 4 and Qwen 3.5 to Balochi: Character-Matched Continued Pre-training, Synthetic Instruction Filtering, Memorization Audits, and Voice Deployment
+          <span class="badge badge-manuscript">Manuscript in Final Prep</span>
+        </div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong>, et al.</div>
+        <div class="pub-venue">Generative LLM Adaptation &amp; Multi-Speaker Speech Study</div>
+        <div class="pub-summary">
+          Establishes character-matched continued pre-training and Bits-Per-Character evaluation across unequal sub-word tokenizers, uncovers a 0.52 AUC failure of perplexity/OOV heuristics on synthetic instruction quality control (<em>Balochi_Instruct_20k</em>), resolves dev-BPC vs. recall-heavy chrF divergence via blind native ratings, conducts a 1,471-prefix copyright memorization audit, and integrates multi-dialect speech synthesis (<em>OmniVoice Balochi v2</em>).
+        </div>
+      </div>
+    </div>
+
+    <div class="pub pub-manuscript" data-pub-cat="manuscript">
+      <div class="pub-year">2026</div>
+      <div class="pub-body">
+        <div class="pub-title">
+          NLP for the Perso-Arabic Macro-Script Family: Unicode Pitfalls, Tokenization Pathologies, and Cross-Lingual Transfer Across 20+ Languages
+          <span class="badge badge-manuscript">Ready for Publication</span>
+        </div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-venue">Comprehensive Survey &amp; Reproducibility Package</div>
+        <div class="pub-summary">
+          Critical survey and empirical audit covering 20+ non-Arabic, non-Persian languages written in extended Perso-Arabic alphabets (~400M+ speakers), including a Unicode codepoint/homoglyph confusion atlas, five empirical resource-census tables, Nastaliq vs. Naskh OCR/VLM typology, and a 15-tokenizer preprocessing pathology audit.
+        </div>
+      </div>
+    </div>
+
+    <div class="pub pub-manuscript" data-pub-cat="manuscript">
+      <div class="pub-year">2026</div>
+      <div class="pub-body">
+        <div class="pub-title">
+          Constructing a Large-Scale Balochi Text Corpus: A Systematic and Auditable Pipeline for a Low-Resource Language (Balochi Corpus v2.24)
+          <span class="badge badge-manuscript">Ready for Publication</span>
+        </div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-venue">Corpus Resource &amp; Provenance Datasheet</div>
+        <div class="pub-summary">
+          Documents the collection, SHA-256 shard verification, containment deduplication, gated language identification, speaker-audited orthographic normalization, and tiered licensing datasheet of a 133,534-document (60.2M-word) multi-domain Balochi text corpus.
+        </div>
+      </div>
+    </div>
+
+    <div class="pub pub-manuscript" data-pub-cat="manuscript">
+      <div class="pub-year">2026</div>
+      <div class="pub-body">
+        <div class="pub-title">
+          Sub-Word Tokenization and Silent Character Loss for Low-Resource Language Balochi (BalToken)
+          <span class="badge badge-manuscript">Ready for Publication</span>
+        </div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-venue">Empirical Tokenizer Study</div>
+        <div class="pub-summary">
+          Benchmarks custom WordPiece, SentencePiece Unigram, and Byte-Level BPE tokenizers tailored to Balochi morphology against 15 multilingual tokenizers using fertility, Min-Entropy, Rényi efficiency, and contrastive diacritic preservation metrics.
+        </div>
+        <div class="pub-links">
+          <a href="https://huggingface.co/hafeez007/balochi-tokenizers" target="_blank" rel="noopener">Hugging Face</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub pub-manuscript" data-pub-cat="manuscript">
+      <div class="pub-year">2026</div>
+      <div class="pub-body">
+        <div class="pub-title">
+          Balochi Named Entity Recognition Using Machine Learning Approach (BNer)
+          <span class="badge badge-manuscript">Ready for Publication</span>
+        </div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-venue">Dataset &amp; Sequence Labeling Benchmark</div>
+        <div class="pub-summary">
+          Introduces <em>BNer</em>, the first gold-standard Named Entity Recognition dataset for Balochi (58,893 tokens across five domains), evaluating CRF, SVM, and k-NN classifiers with POS tags and BILOU encoding (96% F1).
+        </div>
       </div>
     </div>
   </div>
 
-  <div class="pub">
-    <div class="pub-year">2026</div>
-    <div class="pub-body">
-      <div class="pub-title">Language Identification for Low-Resource Language Balochi <span class="badge">In preparation</span></div>
-      <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
-      <div class="pub-venue">Ready for publication</div>
-      <div class="pub-summary">
-        Develops a language identification model that distinguishes Balochi from closely related
-        Perso-Arabic-script languages, supporting reliable corpus collection and filtering for
-        low-resource NLP pipelines.
+  <div data-pub-group="pipeline">
+    <h2>Active Thesis &amp; Existing-Data Research Pipeline</h2>
+    <p style="color:var(--muted); font-size:0.93rem;">
+      Non-overlapping studies and dataset benchmarks currently in development from my PhD corpus releases, structured annotations, and regional archives.
+    </p>
+
+    <div class="pub" data-pub-cat="pipeline">
+      <div class="pub-year">Track A</div>
+      <div class="pub-body">
+        <div class="pub-title">UD_Balochi: A Split-Ergative Universal Dependencies Treebank and Parsing Baselines <span class="badge badge-neutral">Working Paper</span></div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-summary">Constructs the first CoNLL-U Universal Dependencies treebank for Balochi (lemmas, UPOS, morphological features for case/izafat/enclitics/split-ergativity, and dependency arcs), testing cross-lingual biaffine parser transfer from ergative Urdu versus genealogically related nominative-accusative Persian.</div>
+      </div>
+    </div>
+
+    <div class="pub" data-pub-cat="pipeline">
+      <div class="pub-year">Track A</div>
+      <div class="pub-body">
+        <div class="pub-title">BalochiNER-18: A Hierarchical, Nested, and Dialect-Spanning Named Entity Corpus <span class="badge badge-neutral">Working Paper</span></div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-summary">Extends flat Balochi NER to an 18-class hierarchical and nested ontology covering patronymic chains, tribal nisbas, and geopolitical entities across Southern, Eastern, and Western/Iranian Balochi varieties, comparing span-based (Biaffine/W2NER/GLiNER) and instruction-tuned LLM extractors.</div>
+      </div>
+    </div>
+
+    <div class="pub" data-pub-cat="pipeline">
+      <div class="pub-year">Track A</div>
+      <div class="pub-body">
+        <div class="pub-title">Beyond Clean Sentences: Token-Level Code-Switching, Roman Script, and Dialect Identification for Balochi (BalochiLID-Plus) <span class="badge badge-neutral">Working Paper</span></div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-summary">Evaluates hard language identification regimes where standard classifiers fail: word-level Balochi–Urdu–Persian–Brahui–English code-switching, 1–5 token queries, ad-hoc Roman Balochi (<code>bal_latn</code>), and Southern/Western/Eastern dialect classification.</div>
+      </div>
+    </div>
+
+    <div class="pub" data-pub-cat="pipeline">
+      <div class="pub-year">Track A</div>
+      <div class="pub-body">
+        <div class="pub-title">When English Web Filters Fail: A Five-Language Audit of Curation Heuristics for Perso-Arabic Text <span class="badge badge-neutral">Working Paper</span></div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-summary">Demonstrates across Balochi, Brahui, Sindhi, Pashto, and Urdu how English-centric web filters damage Perso-Arabic corpora (50× Luhn PII false positives, 29.9% poetic refrain loss under exact-substring dedup, C4 terminal-punctuation drops, and NFKC character collapse), bundled with the open-source <code>perso-arabic-curate</code> Python toolkit.</div>
+      </div>
+    </div>
+
+    <div class="pub" data-pub-cat="pipeline">
+      <div class="pub-year">Track C</div>
+      <div class="pub-body">
+        <div class="pub-title">BalochiBooks-OCR: Mining a Real-Scan Line-Image Corpus for Nastaliq and Naskh Book OCR and Neural Post-OCR Repair <span class="badge badge-neutral">Working Paper</span></div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-summary">Mines real line-image pairs from 898+ multi-decade scanned Balochi and Brahui books via dual-hypothesis VLM/OCR forced alignment, paired with a 3,000-line human gold benchmark and cascaded linguistic post-OCR restoration of grammatical vowels.</div>
+      </div>
+    </div>
+
+    <div class="pub" data-pub-cat="pipeline">
+      <div class="pub-year">Track C</div>
+      <div class="pub-body">
+        <div class="pub-title">BalochiParallel: Quality-Filtered English–Balochi and Persian–Balochi Machine Translation Data <span class="badge badge-neutral">Working Paper</span></div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-summary">Sentence-aligns and quality-filters 37,300 translated legal, STEM, encyclopedic, and medical documents using adapted Balochi encoder embeddings, combining native back-translation and strict evaluation on 4-way human <em>BalochiBitext-1k</em>.</div>
+      </div>
+    </div>
+
+    <div class="pub" data-pub-cat="pipeline">
+      <div class="pub-year">Track C</div>
+      <div class="pub-body">
+        <div class="pub-title">PakWire: An Authentic Multi-Way Balochi–Brahui–Urdu–English News Parallel Corpus <span class="badge badge-neutral">Working Paper</span></div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-summary">Links multi-desk wire dispatches by publication window, bureau dateline, and named entities to mine authentic human-authored parallel sentences — including the first human-written Balochi–Brahui parallel benchmark.</div>
+      </div>
+    </div>
+
+    <div class="pub" data-pub-cat="pipeline">
+      <div class="pub-year">Track C</div>
+      <div class="pub-body">
+        <div class="pub-title">BalochiSum: Monolingual and Cross-Lingual Headline Generation and Abstractive Summarization <span class="badge badge-neutral">Working Paper</span></div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-summary">Builds abstractive headline and multi-sentence summarization benchmarks from 52,000+ news articles across multiple publishers, introducing morphology-aware ROUGE, Balochi BERTScore, and NER-based entity-faithfulness scoring.</div>
+      </div>
+    </div>
+
+    <div class="pub" data-pub-cat="pipeline">
+      <div class="pub-year">Track C</div>
+      <div class="pub-body">
+        <div class="pub-title">BalochiSafe: Distinguishing Toxic Speech from Conflict Reporting in Multimodal and Code-Mixed Balochi <span class="badge badge-neutral">Working Paper</span></div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-summary">Six-class safety benchmark spanning Perso-Arabic text, Roman code-mixed posts, and spoken audio with token-level span rationales, auditing commercial and open guardrails for false censorship on legitimate conflict journalism.</div>
+      </div>
+    </div>
+
+    <div class="pub" data-pub-cat="pipeline">
+      <div class="pub-year">Track D</div>
+      <div class="pub-body">
+        <div class="pub-title">BalochiNorm: Learning Orthographic Standardization, Clitic Segmentation, and Vowel Restoration from Aligned Corpus Releases <span class="badge badge-neutral">Working Paper</span></div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-summary">Harnesses 133,534 document-aligned pairs across frozen wild-spelling (<code>v2.18</code>) and standardized (<code>v2.24</code>) corpus editions (&gt;3.7M logged edits and native-speaker validation audits) to benchmark finite-state, edit-tagging, and neural normalization models alongside extrinsic TTS and MT improvements.</div>
+      </div>
+    </div>
+
+    <div class="pub" data-pub-cat="pipeline">
+      <div class="pub-year">Track D</div>
+      <div class="pub-body">
+        <div class="pub-title">Roman-to-Perso-Arabic Transliteration for Balochi and Its Effect on Downstream Tasks (Balochi-Rom2Arab) <span class="badge badge-neutral">Working Paper</span></div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-summary">Trains character and byte-level transliterators on wild Roman-Balochi sentences and multi-variant phonetic simulations to recover downstream NER, POS, and translation accuracy on informal chat text.</div>
+      </div>
+    </div>
+
+    <div class="pub" data-pub-cat="pipeline">
+      <div class="pub-year">Track D</div>
+      <div class="pub-body">
+        <div class="pub-title">BalochiMMLU &amp; BalochiEduQA: Curriculum Knowledge, Reading Comprehension, and Retrieval-Augmented Evaluation <span class="badge badge-neutral">Working Paper</span></div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-summary">Evaluates frontier and adapted open LLMs on Grade 5–12 syllabus science/humanities and Balochistan regional history/literature in closed-book versus dense retrieval-augmented settings.</div>
+      </div>
+    </div>
+
+    <div class="pub" data-pub-cat="pipeline">
+      <div class="pub-year">Track D</div>
+      <div class="pub-body">
+        <div class="pub-title">BalochiVerse: Computational Poetics, Meter, Form, and Authorship in Balochi Poetry <span class="badge badge-neutral">Working Paper</span></div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-summary">Models classical quantitative <em>Aruz</em> meters versus syllabic folk forms, diachronic stylometry, and authorship attribution across 25,426 literary and poetry texts (12.9M words).</div>
+      </div>
+    </div>
+
+    <div class="pub" data-pub-cat="pipeline">
+      <div class="pub-year">Track D</div>
+      <div class="pub-body">
+        <div class="pub-title">Same Script, Different Families: Transfer from Balochi to Brahui in the Balochistan Sprachbund <span class="badge badge-neutral">Working Paper</span></div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-summary">Investigates cross-family NLP transfer into Northern Dravidian Brahui, testing whether shared Perso-Arabic script and millennium-long Sprachbund contact allow Northwestern Iranian Balochi encoders to outperform genealogical Dravidian baselines.</div>
       </div>
     </div>
   </div>
 
-  <div class="pub">
-    <div class="pub-year">2025</div>
-    <div class="pub-body">
-      <div class="pub-title">Balochi Named Entity Recognition Using Machine Learning Approach <span class="badge">In preparation</span></div>
-      <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
-      <div class="pub-venue">Ready for publication</div>
-      <div class="pub-summary">
-        Introduces BNer, the first gold-standard Named Entity Recognition dataset for the Balochi
-        language — 58,893 tokens across five domains. Evaluates CRFs, SVMs, and KNNs; SVM achieves an
-        optimal 96% F1-score by leveraging POS features and the BILOU tagging scheme.
-      </div>
-    </div>
-  </div>
+  <h2>Dissertations &amp; Theses</h2>
 
   <div class="pub">
-    <div class="pub-year">2025</div>
+    <div class="pub-year">Ongoing</div>
     <div class="pub-body">
-      <div class="pub-title">Natural Language Processing for Perso-Arabic Languages — A Survey <span class="badge">In preparation</span></div>
-      <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
-      <div class="pub-venue">Ready for publication</div>
-      <div class="pub-summary">
-        A comprehensive systematic review of 100+ research papers (2013–2025) tracking the evolution of NLP
-        techniques — from static word embeddings to large language models — across Perso-Arabic-script
-        languages. Identifies critical resource gaps for understudied languages like Balochi and outlines
-        future directions for a unified NLP ecosystem.
-      </div>
+      <div class="pub-title">Corpus Construction, Contextual Embedding Generation and Named Entity Recognition, and Fine-Tuning LLMs for a Low-Resource Language Balochi <span class="badge">PhD Dissertation</span></div>
+      <div class="pub-authors"><strong>Hafeez Ullah</strong> · Supervisor: Prof. Dr. Mohammad Rafi</div>
+      <div class="pub-venue">FAST — National University of Computer and Emerging Sciences (NUCES), Karachi (with HEC IRSIP Visiting Research Fellowship at Lancaster University, UK; Host: Dr. Tharindu Ranasinghe)</div>
     </div>
   </div>
-
-  <h2>Theses</h2>
 
   <div class="pub">
     <div class="pub-year">2022</div>
     <div class="pub-body">
       <div class="pub-title">Balochi Named Entity Recognition Using Machine Learning Approach <span class="badge">MS Thesis</span></div>
       <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
-      <div class="pub-venue">Mohammad Ali Jinnah University, Karachi</div>
-    </div>
-  </div>
-
-  <div class="pub">
-    <div class="pub-year">Ongoing</div>
-    <div class="pub-body">
-      <div class="pub-title">Corpus Construction, Contextual Embedding Generation, Named Entity Recognition, and Fine-Tuning LLMs for a Low-Resource Language: Balochi <span class="badge">PhD Research</span></div>
-      <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
-      <div class="pub-venue">FAST — National University of Computer and Emerging Sciences, Karachi</div>
+      <div class="pub-venue">Mohammad Ali Jinnah University, Karachi · CGPA 3.77/4.00 (Merit Certificate)</div>
     </div>
   </div>
 </main>
@@ -131,19 +324,31 @@
     <a href="mailto:hafeezullah@ug.edu.pk" title="Email" aria-label="Email">
       <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
     </a>
+    <a href="https://aidirl.github.io/" target="_blank" rel="noopener" title="AIDIRL Research Lab" aria-label="AIDIRL Research Lab">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="15.5" text-anchor="middle" font-size="7.5" font-weight="700" font-family="Inter, Arial, sans-serif">AI</text></svg>
+    </a>
     <a href="https://www.linkedin.com/in/hafeez-ullah-7a5328353/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
       <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
     </a>
     <a href="https://github.com/hafeezug" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
       <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
     </a>
-    <a href="https://huggingface.co/hafeez007" target="_blank" rel="noopener" title="Hugging Face" aria-label="Hugging Face" style="font-size:20px; line-height:22px;">🤗</a>
+    <a href="https://huggingface.co/hafeez007" target="_blank" rel="noopener" title="Hugging Face" aria-label="Hugging Face" style="font-size:18px; line-height:20px;">🤗</a>
     <a href="https://orcid.org/0009-0005-9455-1456" target="_blank" rel="noopener" title="ORCID" aria-label="ORCID">
       <svg viewBox="0 0 24 24"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></svg>
     </a>
     <a href="https://openreview.net/profile?id=~Hafeez_Ullah1" target="_blank" rel="noopener" title="OpenReview" aria-label="OpenReview">
-      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="16" text-anchor="middle" font-size="9" font-weight="700" font-family="Arial, sans-serif">OR</text></svg>
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="15.5" text-anchor="middle" font-size="8.5" font-weight="700" font-family="Inter, Arial, sans-serif">OR</text></svg>
     </a>
+  </div>
+  <div class="footer-links">
+    <a href="index.html">About</a> ·
+    <a href="publications.html">Publications</a> ·
+    <a href="projects.html">Projects</a> ·
+    <a href="teaching.html">Teaching</a> ·
+    <a href="team.html">Team</a> ·
+    <a href="cv.html">CV</a> ·
+    <a href="https://aidirl.github.io/" target="_blank" rel="noopener">AIDIRL Lab</a>
   </div>
   <div>© 2026 Hafeez Ullah · Department of Computer Science, University of Gwadar, Airport Road, Gwadar 91200, Pakistan</div>
 </footer>

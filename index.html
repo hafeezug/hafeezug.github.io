@@ -3,127 +3,581 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hafeez Ullah — University of Gwadar</title>
-  <meta name="description" content="Hafeez Ullah — Chairperson &amp; Lecturer, Department of Computer Science, University of Gwadar. Research in Generative AI, NLP, and Low-Resource Languages (Balochi).">
+  <title>Hafeez Ullah — Chairperson CS &amp; Founding Director AIDIRL | University of Gwadar</title>
+  <meta name="description" content="Hafeez Ullah — Chairperson &amp; Lecturer, Department of Computer Science, and Founding Director of AIDIRL at the University of Gwadar; PhD Scholar at FAST-NUCES Karachi; HEC IRSIP Visiting Research Fellow at Lancaster University, UK.">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+  <script src="assets/js/main.js"></script>
 </head>
 <body>
 
 <nav>
   <div class="nav-inner">
-    <a class="nav-brand" href="index.html">Hafeez Ullah</a>
-    <ul class="nav-links">
-      <li><a href="index.html" class="active">About</a></li>
-      <li><a href="publications.html">Publications</a></li>
-      <li><a href="teaching.html">Teaching</a></li>
-      <li><a href="team.html">Team</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="cv.html">CV</a></li>
-    </ul>
+    <div class="nav-brand-wrap">
+      <a class="nav-brand" href="index.html">Hafeez Ullah</a>
+      <span class="nav-tag">AIDIRL · Univ. of Gwadar</span>
+    </div>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">About</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="cv.html">CV</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode"></button>
+    </div>
   </div>
 </nav>
 
 <main class="container">
   <header class="hero">
-    <div class="hero-grid">
-      <div class="hero-text">
-        <h1>Hafeez <span class="accent">Ullah</span></h1>
-        <p class="subtitle">
-          Chairperson &amp; Lecturer, Department of Computer Science, University of Gwadar<br>
-          PhD Candidate in Computer Science with Artificial Intelligence Specialization, FAST-NUCES Karachi<br>
-          <a href="mailto:hafeezullah@ug.edu.pk">hafeezullah@ug.edu.pk</a>
-        </p>
-      </div>
-      <div class="hero-photo">
-        <img src="https://avatars.githubusercontent.com/u/188498857?v=4" alt="Hafeez Ullah">
-        <div class="caption">Gwadar, Balochistan, Pakistan</div>
+    <div class="hero-card">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <div class="hero-eyebrows">
+            <span class="eyebrow-pill eyebrow-blue">Chairperson, Computer Science · UG</span>
+            <span class="eyebrow-pill eyebrow-teal">Founding Director · AIDIRL</span>
+            <span class="eyebrow-pill eyebrow-amber">HEC IRSIP Fellow · Lancaster Univ., UK</span>
+          </div>
+          <h1>Hafeez <span class="accent">Ullah</span></h1>
+          <ul class="affil-list">
+            <li><span class="affil-dot"></span><span><strong>Chairperson &amp; Lecturer</strong>, Department of Computer Science, <a href="https://ug.edu.pk" target="_blank" rel="noopener">University of Gwadar</a></span></li>
+            <li><span class="affil-dot"></span><span><strong>Founding Director</strong>, <a href="https://aidirl.github.io/" target="_blank" rel="noopener">Artificial Intelligence &amp; Data Innovation Research Lab (AIDIRL)</a></span></li>
+            <li><span class="affil-dot"></span><span><strong>Visiting Research Fellow (HEC IRSIP)</strong>, School of Computing &amp; Communications, <a href="https://www.lancaster.ac.uk" target="_blank" rel="noopener">Lancaster University</a>, UK</span></li>
+            <li><span class="affil-dot"></span><span><strong>PhD Scholar in Computer Science (Artificial Intelligence)</strong>, <a href="https://nu.edu.pk" target="_blank" rel="noopener">FAST-NUCES Karachi</a></span></li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="cv.html">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              Curriculum Vitae
+            </a>
+            <a class="btn" href="https://aidirl.github.io/" target="_blank" rel="noopener">
+              AIDIRL Research Lab ↗
+            </a>
+            <a class="btn" href="publications.html">
+              Publications &amp; Pipeline
+            </a>
+          </div>
+          <div class="profile-chips">
+            <a class="chip" href="mailto:hafeezullah@ug.edu.pk">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              hafeezullah@ug.edu.pk
+            </a>
+            <a class="chip" href="https://www.linkedin.com/in/hafeez-ullah-7a5328353/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              LinkedIn
+            </a>
+            <a class="chip" href="https://github.com/hafeezug" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+              GitHub
+            </a>
+            <a class="chip" href="https://huggingface.co/hafeez007" target="_blank" rel="noopener">
+              🤗 Hugging Face
+            </a>
+            <a class="chip" href="https://orcid.org/0009-0005-9455-1456" target="_blank" rel="noopener">
+              ORCID
+            </a>
+            <a class="chip" href="https://openreview.net/profile?id=~Hafeez_Ullah1" target="_blank" rel="noopener">
+              OpenReview
+            </a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="hero-photo-frame">
+            <img src="https://avatars.githubusercontent.com/u/188498857?v=4" alt="Hafeez Ullah">
+          </div>
+          <div class="caption">Gwadar, Balochistan · Pakistan</div>
+        </div>
       </div>
     </div>
   </header>
 
-  <section id="about">
-    <p>
-      I am the Chairperson of the Department of Computer Science at the
-      <a href="https://ug.edu.pk" target="_blank" rel="noopener">University of Gwadar</a>, where I have taught
-      since 2017, and a PhD candidate in Computer Science with Artificial Intelligence Specialization at
-      <a href="https://nu.edu.pk" target="_blank" rel="noopener">FAST — National University of Computer and Emerging Sciences</a>, Karachi.
-    </p>
-    <p>
-      My research focuses on <strong>Generative AI</strong>, <strong>Natural Language Processing</strong>, and
-      <strong>low-resource languages</strong> — in particular my mother tongue, <strong>Balochi</strong>.
-      My PhD work spans corpus construction, contextual embeddings, named entity recognition, and
-      fine-tuning large language models for Balochi. I built <em>BNer</em>, the first gold-standard
-      NER dataset for Balochi (58,893 tokens across five domains), and contributed the Balochi language
-      to <a href="https://arxiv.org/abs/2510.24081" target="_blank" rel="noopener">Global PIQA</a>,
-      a participatory commonsense-reasoning benchmark built by 350+ researchers covering 140+ language varieties.
-    </p>
-    <p>
-      Alongside research, I have over nine years of experience in university teaching, departmental
-      leadership, and IT governance: I launched the BS Computer Science (AI specialization) and
-      BS Data Science programs at the University of Gwadar, served as Director of IT, and supervise
-      undergraduate final-year projects and research students.
-    </p>
+  <section class="metrics-strip" aria-label="Academic highlights">
+    <div class="metric-card">
+      <div class="metric-kicker">NeurIPS 2026</div>
+      <div class="metric-value">Global PIQA</div>
+      <div class="metric-desc">Published in Evaluations &amp; Datasets Track (Balochi language co-author)</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-kicker">Research Leadership</div>
+      <div class="metric-value">Founding Director</div>
+      <div class="metric-desc">AI &amp; Data Innovation Research Lab (<a href="https://aidirl.github.io/" target="_blank" rel="noopener">AIDIRL</a>), Univ. of Gwadar</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-kicker">HEC IRSIP Fellowship</div>
+      <div class="metric-value">Lancaster Univ.</div>
+      <div class="metric-desc">6-month international AI &amp; LLMs research fellowship in the UK</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-kicker">Academic &amp; IT Governance</div>
+      <div class="metric-value">9+ Years</div>
+      <div class="metric-desc">Chairperson CS, BS AI &amp; BS DS founder, NeurIPS &amp; EMNLP Reviewer</div>
+    </div>
   </section>
 
-  <section id="news">
-    <h2>News</h2>
-    <div class="news-item">
-      <div class="news-date">May 15, 2026</div>
-      <div class="news-body">Participated as an external evaluator of MS theses at the <strong>National University of Computer and Emerging Sciences (NUCES-FAST)</strong>, Karachi.</div>
+  <section id="about">
+    <div class="section-header">
+      <h2>About</h2>
     </div>
-    <div class="news-item">
-      <div class="news-date">May 8, 2026</div>
-      <div class="news-body">Chaired the <strong>6th Board of Studies</strong> of the Department of Computer Science, University of Gwadar.</div>
-    </div>
-    <div class="news-item">
-      <div class="news-date">May 2026</div>
-      <div class="news-body"><a href="https://arxiv.org/abs/2510.24081" target="_blank" rel="noopener">Global PIQA</a> is now on arXiv — I contributed the Balochi language portion of this 100+-language commonsense reasoning benchmark.</div>
-    </div>
-    <div class="news-item">
-      <div class="news-date">Apr 15, 2026</div>
-      <div class="news-body">Participated as a volunteer panelist in <strong>"Promoting Literacy in the Digital Era"</strong> under the RISE Balochistan Programme at Syed Hashmi Auditorium, RCDC, Gwadar.</div>
-    </div>
-    <div class="news-item">
-      <div class="news-date">Apr 8, 2026</div>
-      <div class="news-body">Conducted a voluntary one-day hybrid workshop on <strong>"Effective Use of Artificial Intelligence in Teaching and Learning"</strong> under the <em>Gwadar AI Literacy Initiative (GAILI)</em>, an initiative of AIDIRL, Department of Computer Science.</div>
-    </div>
-    <div class="news-item">
-      <div class="news-date">Apr 2, 2026</div>
-      <div class="news-body">Launched the <strong>Gwadar AI Literacy Initiative (GAILI)</strong> under the AIDIRL, Department of Computer Science.</div>
-    </div>
-    <div class="news-item">
-      <div class="news-date">Mar 26, 2026</div>
-      <div class="news-body">Established the <strong>Artificial Intelligence and Data Innovation Research Lab (AIDIRL)</strong> in the Department of Computer Science, University of Gwadar.</div>
-    </div>
-    <div class="news-item">
-      <div class="news-date">Jan 2026</div>
-      <div class="news-body">Appointed <strong>Chairperson</strong> of the Department of Computer Science, University of Gwadar.</div>
-    </div>
-    <div class="news-item">
-      <div class="news-date">Sep 15, 2025</div>
-      <div class="news-body">Conducted a voluntary one-day workshop on the theme <strong>"How to Use AI Tools in Office Management, Finance and Engineering"</strong> at the Gwadar Development Authority.</div>
-    </div>
-    <div class="news-item">
-      <div class="news-date">2025</div>
-      <div class="news-body">Launched the <strong>BS Computer Science (AI Specialization)</strong> program at the University of Gwadar.</div>
-    </div>
-    <div class="news-item">
-      <div class="news-date">Aug 2024</div>
-      <div class="news-body">Started my <strong>PhD in Computer Science with Artificial Intelligence Specialization</strong> at FAST-NUCES Karachi, specializing in Generative AI, NLP, and low-resource languages.</div>
-    </div>
-    <div class="news-item">
-      <div class="news-date">Dec 2022</div>
-      <div class="news-body">Completed my <strong>MS in Computer Science</strong> at Mohammad Ali Jinnah University (CGPA 3.77) — thesis on Balochi Named Entity Recognition; awarded a Merit Certificate for being among the highest CGPA achievers.</div>
+    <p>
+      I am the <strong>Chairperson and Lecturer</strong> of the Department of Computer Science at the
+      <a href="https://ug.edu.pk" target="_blank" rel="noopener">University of Gwadar</a>, where I have taught since 2017,
+      and the <strong>Founding Director</strong> of the
+      <a href="https://aidirl.github.io/" target="_blank" rel="noopener"><strong>Artificial Intelligence &amp; Data Innovation Research Lab (AIDIRL)</strong></a>.
+      Concurrently, I am pursuing my PhD in Computer Science (Artificial Intelligence Specialization) at
+      <a href="https://nu.edu.pk" target="_blank" rel="noopener">FAST — National University of Computer and Emerging Sciences (NUCES)</a>,
+      Karachi, under the supervision of <strong>Prof. Dr. Mohammad Rafi</strong>.
+    </p>
+    <p>
+      In 2026, I was awarded a six-month international research fellowship through the Higher Education Commission (HEC) of Pakistan's
+      <strong>International Research Support Initiative Program (IRSIP)</strong> to visit <strong>Lancaster University, United Kingdom</strong>
+      (School of Computing and Communications), hosted by <strong>Dr. Tharindu Ranasinghe</strong>, conducting research on
+      Artificial Intelligence and Large Language Models (LLMs).
+    </p>
+    <p>
+      My research centers on <strong>Generative AI</strong>, <strong>Natural Language Processing</strong>, and
+      <strong>low-resource Perso-Arabic languages</strong> — with a sustained focus on my mother tongue, <strong>Balochi</strong>.
+      My doctoral programme spans large-scale auditable corpus construction (<em>Balochi Corpus v2.24</em>, 60.2M words across 133,534 documents),
+      orthographic standardization, sub-word tokenization (<a href="https://huggingface.co/hafeez007/balochi-tokenizers" target="_blank" rel="noopener"><em>BalToken</em></a>),
+      contextual encoder pre-training and cross-lingual transfer, named entity recognition (<em>BNer</em>, 58,893 gold tokens across five domains),
+      and character-matched adaptation of decoder LLMs (<em>Gemma 4</em>, <em>Qwen 3.5</em>) and multi-dialect speech synthesis (<em>OmniVoice Balochi</em>).
+      I co-authored <a href="https://arxiv.org/abs/2510.24081" target="_blank" rel="noopener"><strong>Global PIQA</strong></a>
+      (<strong>published at NeurIPS 2026</strong>, Evaluations &amp; Datasets Track), and serve as an <strong>Ethics Reviewer for NeurIPS 2026</strong>
+      and <strong>Reviewer for the FinNLP Workshop at EMNLP 2026</strong>.
+    </p>
+
+    <div class="spotlight-grid">
+      <div class="spotlight-card aidirl">
+        <div>
+          <div class="spotlight-top">
+            <span class="badge badge-published">Founding Director · Est. Mar 2026</span>
+          </div>
+          <h3>Artificial Intelligence &amp; Data Innovation Research Lab (AIDIRL)</h3>
+          <div class="spotlight-meta">Department of Computer Science · University of Gwadar</div>
+          <p>
+            Founded UG's dedicated AI and data-science research facility producing problem-driven, Pakistan-specific AI research — anchored by a flagship programme in low-resource language technology for Balochi (<em>BNer</em>, <em>BGLUE</em>), multilingual agentic AI, and LLM evaluation across ten national-priority domains, alongside the <em>Gwadar AI Literacy Initiative (GAILI)</em> and the <em>Summer Research Internship Program</em>.
+          </p>
+        </div>
+        <div class="spotlight-footer">
+          <a href="https://aidirl.github.io/" target="_blank" rel="noopener">Visit aidirl.github.io →</a>
+        </div>
+      </div>
+
+      <div class="spotlight-card lancaster">
+        <div>
+          <div class="spotlight-top">
+            <span class="badge badge-award">HEC IRSIP International Fellowship · 2026</span>
+          </div>
+          <h3>Visiting Research Fellowship — Lancaster University, UK</h3>
+          <div class="spotlight-meta">School of Computing &amp; Communications · Host: Dr. Tharindu Ranasinghe</div>
+          <p>
+            Awarded a competitive six-month international research fellowship by the Higher Education Commission (HEC) of Pakistan under the <em>International Research Support Initiative Program (IRSIP)</em> to conduct collaborative research on Artificial Intelligence and Large Language Models at Lancaster University, United Kingdom (PhD Supervisor: Prof. Dr. Mohammad Rafi, FAST-NUCES).
+          </p>
+        </div>
+        <div class="spotlight-footer">
+          <a href="https://www.linkedin.com/in/hafeez-ullah-7a5328353/" target="_blank" rel="noopener">View announcement on LinkedIn →</a>
+        </div>
+      </div>
     </div>
   </section>
 
   <section id="interests">
-    <h2>Research interests</h2>
+    <div class="section-header">
+      <h2>Research Interests</h2>
+    </div>
     <div class="card-grid">
-      <div class="card"><h3>Low-Resource NLP</h3><p>Corpus construction, tokenization, embeddings, and named entity recognition for Balochi and other Arabic-script languages.</p></div>
-      <div class="card"><h3>Generative &amp; Agentic AI</h3><p>Fine-tuning large language models, LLM evaluation, and building agentic AI systems.</p></div>
-      <div class="card"><h3>Multilingual Evaluation</h3><p>Culturally grounded benchmarks and cross-lingual performance gaps in state-of-the-art LLMs.</p></div>
+      <div class="card">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <h3>Low-Resource &amp; Perso-Arabic NLP</h3>
+        <p>Auditable corpus construction, orthographic normalization, sub-word tokenization, contextual encoders, UD parsing, and NER for Balochi and script-sharing neighbors.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+        </div>
+        <h3>Generative, Multimodal &amp; Speech AI</h3>
+        <p>Character-matched continued pre-training and instruction tuning of LLMs (Gemma 4, Qwen 3.5), multi-speaker dialectal TTS, and real-scan Nastaliq/Naskh book OCR.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <h3>Multilingual Evaluation &amp; Safety</h3>
+        <p>Culturally grounded physical and curriculum benchmarks (Global PIQA, BalochiMMLU), cross-family Sprachbund transfer, and conflict-aware toxicity evaluation.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg>
+        </div>
+        <h3>Agentic AI &amp; Regional Impact</h3>
+        <p>Tool-using multilingual agents (TFAgent, NavAgent) and applied AI for education, governance, and coastal Balochistan through AIDIRL.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="section-header">
+      <h2>Publications &amp; Research Pipeline</h2>
+      <a href="publications.html" style="font-size:0.88rem; font-weight:600;">Full publications page →</a>
+    </div>
+    <p style="color:var(--muted); font-size:0.93rem;">
+      Peer-reviewed publications, completed manuscripts ready for submission, and active research papers emerging from my PhD thesis and curated Balochi / Perso-Arabic datasets.
+    </p>
+
+    <div class="filter-bar" role="tablist" aria-label="Filter publications">
+      <button class="filter-btn active" type="button" data-pub-filter="all">All (21)</button>
+      <button class="filter-btn" type="button" data-pub-filter="published">Published (1)</button>
+      <button class="filter-btn" type="button" data-pub-filter="manuscript">Completed &amp; Pre-Submission Manuscripts (6)</button>
+      <button class="filter-btn" type="button" data-pub-filter="pipeline">Thesis &amp; Dataset Research Pipeline (14)</button>
+    </div>
+
+    <!-- 1. PUBLISHED -->
+    <div class="pub pub-featured" data-pub-cat="published">
+      <div class="pub-year">2026</div>
+      <div class="pub-body">
+        <div class="pub-title">
+          Global PIQA: Evaluating Physical Commonsense Reasoning Across 100+ Languages and Cultures
+          <span class="badge badge-published">Published · NeurIPS 2026</span>
+        </div>
+        <div class="pub-authors">Tyler A. Chang, Catherine Arnett, et al. — including <strong>Hafeez Ullah</strong> (co-author, Balochi language lead)</div>
+        <div class="pub-venue">Advances in Neural Information Processing Systems (NeurIPS 2026), Evaluations &amp; Datasets Track</div>
+        <div class="pub-summary">
+          A participatory physical commonsense reasoning benchmark constructed by 350+ researchers across 65+ countries, spanning 141 language varieties, 19 language families, and 24 writing systems. Contributed and verified the culturally grounded Balochi benchmark splits, exposing substantial accuracy gaps between high- and low-resource languages in frontier LLMs.
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2510.24081" target="_blank" rel="noopener">arXiv:2510.24081</a>
+          <a href="https://arxiv.org/pdf/2510.24081" target="_blank" rel="noopener">PDF</a>
+          <a href="https://github.com/mrlbenchmarks/global-piqa" target="_blank" rel="noopener">Code &amp; Benchmark</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. COMPLETED & PRE-SUBMISSION MANUSCRIPTS -->
+    <div class="pub pub-manuscript" data-pub-cat="manuscript">
+      <div class="pub-year">2026</div>
+      <div class="pub-body">
+        <div class="pub-title">
+          Monolingual Pre-training, Multilingual Adaptation, or Related-Language Transfer? Developing Language Models for Unseen Script-Sharing Languages
+          <span class="badge badge-manuscript">Manuscript Ready · TACL</span>
+        </div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong>, et al.</div>
+        <div class="pub-venue">PhD Thesis Flagship Encoder Study (18 encoders · 20 tokenizers audited)</div>
+        <div class="pub-summary">
+          Evaluates scratch BERT pre-training versus continual MLM and LoRA adaptation on a 60.2M-word Balochi corpus across harmonized NER, UPOS, 12-class LID, multi-genre blind evaluation (<em>Gold v3</em>), zero-shot Urdu vs. Persian transfer, and 4-way <em>BalochiBitext-1k</em> retrieval — proving via causal ablations that destructive diacritic stripping outweighs sub-word fertility.
+        </div>
+      </div>
+    </div>
+
+    <div class="pub pub-manuscript" data-pub-cat="manuscript">
+      <div class="pub-year">2026</div>
+      <div class="pub-body">
+        <div class="pub-title">
+          Adapting Gemma 4 and Qwen 3.5 to Balochi: Character-Matched Continued Pre-training, Synthetic Instruction Filtering, Memorization Audits, and Voice Deployment
+          <span class="badge badge-manuscript">Manuscript in Final Prep</span>
+        </div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong>, et al.</div>
+        <div class="pub-venue">PhD Thesis Generative LLM &amp; Speech Study</div>
+        <div class="pub-summary">
+          Introduces character-matched continued pre-training and Bits-Per-Character evaluation across unequal tokenizers, demonstrates that perplexity/OOV filters fail to catch unidiomatic synthetic SFT errors (0.52 AUC on <em>Balochi_Instruct_20k</em>), audits verbatim memorization on OCR literature, and pairs the adapted model with multi-speaker Balochi TTS (<em>OmniVoice v2</em>).
+        </div>
+      </div>
+    </div>
+
+    <div class="pub pub-manuscript" data-pub-cat="manuscript">
+      <div class="pub-year">2026</div>
+      <div class="pub-body">
+        <div class="pub-title">
+          NLP for the Perso-Arabic Macro-Script Family: Unicode Pitfalls, Tokenization Pathologies, and Cross-Lingual Transfer Across 20+ Languages
+          <span class="badge badge-manuscript">Ready for Publication</span>
+        </div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-venue">Comprehensive Survey &amp; Empirical Reproducibility Artifact</div>
+        <div class="pub-summary">
+          Systematic macro-script survey spanning 400M+ speakers of non-Arabic, non-Persian extended Perso-Arabic languages (Urdu, Balochi, Sindhi, Pashto, Punjabi/Shahmukhi, Saraiki, Brahui, Sorani Kurdish, Uyghur, and others), accompanied by five resource-census datasets and a 15-tokenizer empirical audit of Unicode homoglyphs and silent character loss.
+        </div>
+      </div>
+    </div>
+
+    <div class="pub pub-manuscript" data-pub-cat="manuscript">
+      <div class="pub-year">2026</div>
+      <div class="pub-body">
+        <div class="pub-title">
+          Constructing a Large-Scale Balochi Text Corpus: A Systematic and Auditable Pipeline for a Low-Resource Language (Balochi Corpus v2.24)
+          <span class="badge badge-manuscript">Ready for Publication</span>
+        </div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-venue">Dataset &amp; Provenance Datasheet (133,534 documents · 60.2M words)</div>
+        <div class="pub-summary">
+          Presents a dual-edition, SHA-256-verified multi-domain Balochi text corpus with document-level containment deduplication, Brahui/Urdu gated language filtering, native-speaker-audited orthographic standardization, and tiered licensing metadata.
+        </div>
+      </div>
+    </div>
+
+    <div class="pub pub-manuscript" data-pub-cat="manuscript">
+      <div class="pub-year">2026</div>
+      <div class="pub-body">
+        <div class="pub-title">
+          Sub-Word Tokenization and Silent Character Loss for the Low-Resource Language Balochi (BalToken)
+          <span class="badge badge-manuscript">Ready for Publication</span>
+        </div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-venue">Empirical Tokenizer Study &amp; Open-Source Release</div>
+        <div class="pub-summary">
+          Trains and benchmarks WordPiece, SentencePiece Unigram, and Byte-Level BPE tokenizers tailored to Balochi morphology and contrastive diacritics against 15 multilingual tokenizers using fertility, Min-Entropy, Rényi efficiency, and character-preservation audits.
+        </div>
+        <div class="pub-links">
+          <a href="https://huggingface.co/hafeez007/balochi-tokenizers" target="_blank" rel="noopener">Hugging Face Models</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub pub-manuscript" data-pub-cat="manuscript">
+      <div class="pub-year">2026</div>
+      <div class="pub-body">
+        <div class="pub-title">
+          Balochi Named Entity Recognition Using Machine Learning Approach (BNer)
+          <span class="badge badge-manuscript">Ready for Publication</span>
+        </div>
+        <div class="pub-authors"><strong>Hafeez Ullah</strong></div>
+        <div class="pub-venue">Benchmark Dataset &amp; Sequence Labeling Study</div>
+        <div class="pub-summary">
+          Introduces <em>BNer</em>, the first gold-standard Named Entity Recognition dataset for Balochi comprising 58,893 tokens across five domains, benchmarking CRF, SVM, and k-NN architectures with POS features and BILOU tagging (96% optimal F1).
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. THESIS & EXISTING-DATA RESEARCH PIPELINE (FROM "ADDRESSING SUPERVISOR COMMENTS") -->
+    <div data-pub-group="pipeline">
+      <div class="pipeline-track-title">Track I · Core Morphosyntax, Language Identification &amp; Corpus Curation</div>
+      <div class="pipeline-grid">
+        <div class="pipeline-card" data-pub-cat="pipeline">
+          <div class="pipeline-card-top">
+            <span class="pipeline-code">Core NLP · UD</span>
+            <span class="badge badge-neutral">Working Paper</span>
+          </div>
+          <h4>UD_Balochi: A Split-Ergative Universal Dependencies Treebank and Parsing Baselines</h4>
+          <p>CoNLL-U morphological and dependency treebank built from <em>Gold v3</em> and structured lexical/morphological archives, testing split-ergative syntactic transfer from Urdu vs. Persian.</p>
+        </div>
+        <div class="pipeline-card" data-pub-cat="pipeline">
+          <div class="pipeline-card-top">
+            <span class="pipeline-code">Core NLP · NER</span>
+            <span class="badge badge-neutral">Working Paper</span>
+          </div>
+          <h4>BalochiNER-18: A Hierarchical, Nested, and Dialect-Spanning Named Entity Corpus</h4>
+          <p>Upgrades flat entity tagging to an 18-class nested ontology (patronymics, tribal nisbas, geopolitical entities) spanning Southern, Eastern, and Western/Iranian Balochi.</p>
+        </div>
+        <div class="pipeline-card" data-pub-cat="pipeline">
+          <div class="pipeline-card-top">
+            <span class="pipeline-code">Core NLP · LID</span>
+            <span class="badge badge-neutral">Working Paper</span>
+          </div>
+          <h4>Beyond Clean Sentences: Token-Level Code-Switching, Roman Script, and Dialect Identification for Balochi</h4>
+          <p>Benchmarks intra-sentential code-switching, 1–5 token queries, ad-hoc Roman Balochi (<code>bal_latn</code>), and <code>bcc</code>/<code>bgn</code>/<code>bgp</code> dialectometry across <em>BalochiLID</em>.</p>
+        </div>
+        <div class="pipeline-card" data-pub-cat="pipeline">
+          <div class="pipeline-card-top">
+            <span class="pipeline-code">Corpus Audit &amp; Toolkit</span>
+            <span class="badge badge-neutral">Working Paper</span>
+          </div>
+          <h4>When English Web Filters Fail: A Five-Language Audit of Curation Heuristics for Perso-Arabic Text</h4>
+          <p>Quantifies Luhn PII false positives, poetic refrain deletion under substring dedup, C4 punctuation loss, and NFKC collapse across Balochi, Brahui, Sindhi, Pashto, and Urdu (<code>perso-arabic-curate</code>).</p>
+        </div>
+      </div>
+
+      <div class="pipeline-track-title">Track II · Multimodal OCR, Parallel Translation, Summarization &amp; Safety</div>
+      <div class="pipeline-grid">
+        <div class="pipeline-card" data-pub-cat="pipeline">
+          <div class="pipeline-card-top">
+            <span class="pipeline-code">Document AI · OCR</span>
+            <span class="badge badge-neutral">Working Paper</span>
+          </div>
+          <h4>BalochiBooks-OCR: Mining a Real-Scan Line-Image Corpus for Nastaliq &amp; Naskh Book OCR and Post-OCR Repair</h4>
+          <p>Dual-hypothesis VLM/OCR line alignment across 898+ scanned Balochi and Brahui books paired with neural post-OCR grammatical clitic and vowel restoration.</p>
+        </div>
+        <div class="pipeline-card" data-pub-cat="pipeline">
+          <div class="pipeline-card-top">
+            <span class="pipeline-code">Machine Translation</span>
+            <span class="badge badge-neutral">Working Paper</span>
+          </div>
+          <h4>BalochiParallel: Quality-Filtered English–Balochi and Persian–Balochi Machine Translation Data</h4>
+          <p>Margin-filtered sentence alignment across 37,300 translated multi-domain documents, native back-translation, and evaluation on 4-way human <em>BalochiBitext-1k</em>.</p>
+        </div>
+        <div class="pipeline-card" data-pub-cat="pipeline">
+          <div class="pipeline-card-top">
+            <span class="pipeline-code">Multilingual Wire</span>
+            <span class="badge badge-neutral">Working Paper</span>
+          </div>
+          <h4>PakWire: An Authentic Multi-Way Balochi–Brahui–Urdu–English News Parallel Corpus</h4>
+          <p>Temporal, dateline, and entity-linked wire dispatches yielding authentic journalist-authored bitext across the Iranian–Dravidian Balochistan Sprachbund.</p>
+        </div>
+        <div class="pipeline-card" data-pub-cat="pipeline">
+          <div class="pipeline-card-top">
+            <span class="pipeline-code">Summarization</span>
+            <span class="badge badge-neutral">Working Paper</span>
+          </div>
+          <h4>BalochiSum: Monolingual and Cross-Lingual Headline Generation and Abstractive Summarization</h4>
+          <p>Curated from 52,000+ multi-publisher news articles with morphology-aware ROUGE, Balochi BERTScore, and NER-based entity-faithfulness metrics.</p>
+        </div>
+        <div class="pipeline-card" data-pub-cat="pipeline">
+          <div class="pipeline-card-top">
+            <span class="pipeline-code">AI Safety · Multimodal</span>
+            <span class="badge badge-neutral">Working Paper</span>
+          </div>
+          <h4>BalochiSafe: Distinguishing Toxic Speech from Conflict Reporting in Multimodal and Code-Mixed Balochi</h4>
+          <p>Six-class text, Roman code-mixed, and spoken-audio safety dataset with token-level rationales auditing LLM false censorship on legitimate conflict journalism.</p>
+        </div>
+      </div>
+
+      <div class="pipeline-track-title">Track III · Orthography, Transliteration, Curriculum RAG, Poetics &amp; Sprachbund Transfer</div>
+      <div class="pipeline-grid">
+        <div class="pipeline-card" data-pub-cat="pipeline">
+          <div class="pipeline-card-top">
+            <span class="pipeline-code">Orthography &amp; GEC</span>
+            <span class="badge badge-neutral">Working Paper</span>
+          </div>
+          <h4>BalochiNorm: Learning Orthographic Standardization, Clitic Segmentation, and Vowel Restoration from Aligned Releases</h4>
+          <p>Supervised and rule-guided normalization across 133,534 document-aligned <code>v2.18</code>–<code>v2.24</code> pairs (&gt;3.7M logged edits and native-speaker decoy checks) with extrinsic TTS/MT gains.</p>
+        </div>
+        <div class="pipeline-card" data-pub-cat="pipeline">
+          <div class="pipeline-card-top">
+            <span class="pipeline-code">Transliteration</span>
+            <span class="badge badge-neutral">Working Paper</span>
+          </div>
+          <h4>Roman-to-Perso-Arabic Transliteration for Balochi and Its Effect on Downstream Tasks (Balochi-Rom2Arab)</h4>
+          <p>Many-to-one neural transliteration of informal Latin Balochi spellings recovering cross-script NER, POS, and translation performance.</p>
+        </div>
+        <div class="pipeline-card" data-pub-cat="pipeline">
+          <div class="pipeline-card-top">
+            <span class="pipeline-code">Educational AI &amp; RAG</span>
+            <span class="badge badge-neutral">Working Paper</span>
+          </div>
+          <h4>BalochiMMLU &amp; BalochiEduQA: Curriculum Knowledge, Reading Comprehension, and Retrieval-Augmented QA</h4>
+          <p>Regional history, literature, and Grade 5–12 syllabus evaluation comparing closed-book frontier/open LLMs against dense Balochi RAG.</p>
+        </div>
+        <div class="pipeline-card" data-pub-cat="pipeline">
+          <div class="pipeline-card-top">
+            <span class="pipeline-code">Computational Humanities</span>
+            <span class="badge badge-neutral">Working Paper</span>
+          </div>
+          <h4>BalochiVerse: Computational Poetics, Meter, Form, and Authorship in Balochi Poetry</h4>
+          <p>Quantitative <em>Aruz</em> vs. folk meter classification, stylometry, and poetic structure analysis across 25,426 literary documents (12.9M words).</p>
+        </div>
+        <div class="pipeline-card" data-pub-cat="pipeline">
+          <div class="pipeline-card-top">
+            <span class="pipeline-code">Cross-Family Transfer</span>
+            <span class="badge badge-neutral">Working Paper</span>
+          </div>
+          <h4>Same Script, Different Families: Transfer from Balochi to Brahui in the Balochistan Sprachbund</h4>
+          <p>Tests Northwestern Iranian vs. Indo-Aryan vs. genealogical Dravidian encoder transfer into Northern Dravidian Brahui NLP tasks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="credentials">
+    <div class="section-header">
+      <h2>Service, Honours &amp; Credentials</h2>
+      <a href="cv.html" style="font-size:0.88rem; font-weight:600;">Full CV →</a>
+    </div>
+    <div class="card-grid-2">
+      <div class="card">
+        <h3>Peer Review &amp; Academic Governance</h3>
+        <ul style="margin:0.55rem 0 0 1.1rem; font-size:0.89rem; color:var(--text); line-height:1.6;">
+          <li><strong>Ethics Reviewer</strong> — <em>NeurIPS 2026</em> (Conference on Neural Information Processing Systems)</li>
+          <li><strong>Reviewer, FinNLP Workshop</strong> — <em>EMNLP 2026</em> (Empirical Methods in Natural Language Processing)</li>
+          <li><strong>External MS Thesis Evaluator</strong> — <em>FAST-NUCES Karachi</em> (May 2026)</li>
+          <li><strong>Chair, 6th Board of Studies</strong> — <em>Department of Computer Science, University of Gwadar</em> (May 2026)</li>
+          <li><strong>AI Capacity-Building Workshops</strong> — <em>Gwadar Port Authority</em>, <em>Gwadar Development Authority</em>, and regional educators under <em>GAILI</em></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Fellowships, Awards &amp; Certifications</h3>
+        <ul style="margin:0.55rem 0 0 1.1rem; font-size:0.89rem; color:var(--text); line-height:1.6;">
+          <li><strong>HEC IRSIP Six-Month Research Fellowship</strong> — Visiting Researcher at <em>Lancaster University, UK</em> (2026)</li>
+          <li><strong>Gold Medal</strong> — <em>Syed Hashmi Reference Library</em> (Highest score, Balochi Language Certificate Course)</li>
+          <li><strong>Merit Certificate</strong> — <em>Mohammad Ali Jinnah University</em> (Highest CGPA achievers, MS CS 3.77/4.00)</li>
+          <li><strong>13 Specializations &amp; Certificates</strong> — <em>IBM</em> (GenAI for Project Managers 2026, GenAI Engineering with LLMs, GenAI for Educators, AI Agents), <em>Vanderbilt University</em> (AI Agent Developer, Agentic Architecture, Custom GPTs), <em>DeepLearning.AI</em> (Deep Learning, crewAI), <em>Whizlabs/NVIDIA</em>, <em>HEC Master Trainer</em></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="section-header">
+      <h2>News &amp; Updates</h2>
+    </div>
+    <div class="news-list">
+      <div class="news-item">
+        <div class="news-date">Late 2026</div>
+        <div class="news-body"><a href="https://arxiv.org/abs/2510.24081" target="_blank" rel="noopener"><strong>Global PIQA</strong></a> (<em>Evaluating Physical Commonsense Reasoning Across 100+ Languages and Cultures</em>, Balochi language co-author) is <strong>published at NeurIPS 2026</strong> (Evaluations &amp; Datasets Track).</div>
+      </div>
+      <div class="news-item">
+        <div class="news-date">2026</div>
+        <div class="news-body">Served as <strong>Ethics Reviewer</strong> for <strong>NeurIPS 2026</strong> and <strong>Reviewer</strong> for the <strong>FinNLP Workshop at EMNLP 2026</strong>.</div>
+      </div>
+      <div class="news-item">
+        <div class="news-date">Oct 2026</div>
+        <div class="news-body">Awarded a six-month international research fellowship under HEC Pakistan's <strong>International Research Support Initiative Program (IRSIP)</strong> to visit <strong>Lancaster University, UK</strong>, hosted by <strong>Dr. Tharindu Ranasinghe</strong> (with PhD supervisor <strong>Prof. Dr. Mohammad Rafi</strong>, FAST-NUCES), to conduct research on AI and Large Language Models.</div>
+      </div>
+      <div class="news-item">
+        <div class="news-date">Jul 6, 2026</div>
+        <div class="news-body">Launched the 6-week <strong>AIDIRL Summer Internship Program 2026</strong> in applied AI and data-science research at the Department of Computer Science, University of Gwadar.</div>
+      </div>
+      <div class="news-item">
+        <div class="news-date">Jun 2026</div>
+        <div class="news-body">Released open-source <strong>Balochi Sub-word Tokenizers</strong> (WordPiece, SentencePiece, and BPE) on <a href="https://huggingface.co/hafeez007/balochi-tokenizers" target="_blank" rel="noopener">Hugging Face</a>.</div>
+      </div>
+      <div class="news-item">
+        <div class="news-date">May 15, 2026</div>
+        <div class="news-body">Participated as an external evaluator of MS theses at the <strong>National University of Computer and Emerging Sciences (FAST-NUCES)</strong>, Karachi.</div>
+      </div>
+      <div class="news-item">
+        <div class="news-date">May 8, 2026</div>
+        <div class="news-body">Chaired the <strong>6th Board of Studies</strong> of the Department of Computer Science, University of Gwadar.</div>
+      </div>
+      <div class="news-item">
+        <div class="news-date">Apr 15, 2026</div>
+        <div class="news-body">Participated as a volunteer panelist in <strong>"Promoting Literacy in the Digital Era"</strong> under the RISE Balochistan Programme at Syed Hashmi Auditorium, RCDC, Gwadar.</div>
+      </div>
+      <div class="news-item">
+        <div class="news-date">Apr 8, 2026</div>
+        <div class="news-body">Conducted a voluntary one-day hybrid workshop on <strong>"Effective Use of Artificial Intelligence in Teaching and Learning"</strong> under the <em>Gwadar AI Literacy Initiative (GAILI)</em>, AIDIRL.</div>
+      </div>
+      <div class="news-item">
+        <div class="news-date">Apr 2, 2026</div>
+        <div class="news-body">Launched the <strong>Gwadar AI Literacy Initiative (GAILI)</strong> under <a href="https://aidirl.github.io/" target="_blank" rel="noopener">AIDIRL</a>, Department of Computer Science, University of Gwadar.</div>
+      </div>
+      <div class="news-item">
+        <div class="news-date">Mar 26, 2026</div>
+        <div class="news-body">Founded and established the <a href="https://aidirl.github.io/" target="_blank" rel="noopener"><strong>Artificial Intelligence &amp; Data Innovation Research Lab (AIDIRL)</strong></a> as <strong>Founding Director</strong> in the Department of Computer Science, University of Gwadar.</div>
+      </div>
+      <div class="news-item">
+        <div class="news-date">Jan 2026</div>
+        <div class="news-body">Appointed <strong>Chairperson</strong> of the Department of Computer Science, University of Gwadar.</div>
+      </div>
+      <div class="news-item news-extra news-hidden">
+        <div class="news-date">Sep 15, 2025</div>
+        <div class="news-body">Conducted a voluntary workshop on <strong>"How to Use AI Tools in Office Management, Finance and Engineering"</strong> at the Gwadar Development Authority (alongside training for <strong>Gwadar Port Authority</strong> staff on AI for Office Productivity).</div>
+      </div>
+      <div class="news-item news-extra news-hidden">
+        <div class="news-date">2025</div>
+        <div class="news-body">Launched the <strong>BS Computer Science (AI Specialization)</strong> degree program at the University of Gwadar.</div>
+      </div>
+      <div class="news-item news-extra news-hidden">
+        <div class="news-date">Aug 2024</div>
+        <div class="news-body">Started my <strong>PhD in Computer Science (Artificial Intelligence Specialization)</strong> at FAST-NUCES Karachi.</div>
+      </div>
+      <div class="news-item news-extra news-hidden">
+        <div class="news-date">Dec 2022</div>
+        <div class="news-body">Completed my <strong>MS in Computer Science</strong> at Mohammad Ali Jinnah University (CGPA 3.77/4.00) — thesis on Balochi Named Entity Recognition; awarded a Merit Certificate among the highest CGPA achievers.</div>
+      </div>
+    </div>
+    <div class="news-toggle-wrap">
+      <button id="news-toggle-btn" class="btn" type="button">Show earlier milestones (2022–2025)</button>
     </div>
   </section>
 </main>
@@ -133,13 +587,31 @@
     <a href="mailto:hafeezullah@ug.edu.pk" title="Email" aria-label="Email">
       <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
     </a>
+    <a href="https://aidirl.github.io/" target="_blank" rel="noopener" title="AIDIRL Research Lab" aria-label="AIDIRL Research Lab">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="15.5" text-anchor="middle" font-size="7.5" font-weight="700" font-family="Inter, Arial, sans-serif">AI</text></svg>
+    </a>
     <a href="https://www.linkedin.com/in/hafeez-ullah-7a5328353/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
       <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
     </a>
     <a href="https://github.com/hafeezug" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
       <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
     </a>
-    <a href="https://huggingface.co/hafeez007" target="_blank" rel="noopener" title="Hugging Face" aria-label="Hugging Face" style="font-size:20px; line-height:22px;">🤗</a>
+    <a href="https://huggingface.co/hafeez007" target="_blank" rel="noopener" title="Hugging Face" aria-label="Hugging Face" style="font-size:18px; line-height:20px;">🤗</a>
+    <a href="https://orcid.org/0009-0005-9455-1456" target="_blank" rel="noopener" title="ORCID" aria-label="ORCID">
+      <svg viewBox="0 0 24 24"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></svg>
+    </a>
+    <a href="https://openreview.net/profile?id=~Hafeez_Ullah1" target="_blank" rel="noopener" title="OpenReview" aria-label="OpenReview">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="15.5" text-anchor="middle" font-size="8.5" font-weight="700" font-family="Inter, Arial, sans-serif">OR</text></svg>
+    </a>
+  </div>
+  <div class="footer-links">
+    <a href="index.html">About</a> ·
+    <a href="publications.html">Publications</a> ·
+    <a href="projects.html">Projects</a> ·
+    <a href="teaching.html">Teaching</a> ·
+    <a href="team.html">Team</a> ·
+    <a href="cv.html">CV</a> ·
+    <a href="https://aidirl.github.io/" target="_blank" rel="noopener">AIDIRL Lab</a>
   </div>
   <div>© 2026 Hafeez Ullah · Department of Computer Science, University of Gwadar, Airport Road, Gwadar 91200, Pakistan</div>
 </footer>
