@@ -527,9 +527,10 @@ html[data-theme="dark"] .btn-primary:hover {
 }
 
 .hero-photo img {
-  width: 200px;
-  height: 200px;
+  width: 196px;
+  height: 244px;
   object-fit: cover;
+  object-position: center top;
   border-radius: 10px;
   display: block;
 }
@@ -545,7 +546,7 @@ html[data-theme="dark"] .btn-primary:hover {
   .hero-card { padding: 1.5rem 1.35rem; }
   .hero-grid { flex-direction: column-reverse; align-items: center; text-align: left; gap: 1.35rem; }
   .hero-photo { flex: 0 0 auto; }
-  .hero-photo img { width: 155px; height: 155px; }
+  .hero-photo img { width: 156px; height: 196px; }
   h1 { font-size: 2rem; }
 }
 
